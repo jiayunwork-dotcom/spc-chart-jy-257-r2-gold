@@ -37,7 +37,7 @@ func Analyze(values []float64, sigma float64) (Result, error) {
 	if len(values) == 0 {
 		return Result{}, fmt.Errorf("no values to analyze")
 	}
-	if sigma < 0 {
+	if sigma <= 0 {
 		return Result{}, fmt.Errorf("sigma must be positive, got %v", sigma)
 	}
 	var sum float64
